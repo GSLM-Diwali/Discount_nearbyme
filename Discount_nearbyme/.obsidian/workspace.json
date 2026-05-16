@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "meeting-notes/2026-05-kickoff.md",
+                "file": "specs/benefit-entity-schema.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2026-05-kickoff"
+              "title": "benefit-entity-schema"
             }
           }
         ]
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "meeting-notes/2026-05-kickoff.md",
+                "file": "specs/benefit-entity-schema.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,7 +120,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "2026-05-kickoff 의 백링크"
+              "title": "benefit-entity-schema 의 백링크"
             }
           },
           {
@@ -129,12 +129,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "meeting-notes/2026-05-kickoff.md",
+                "file": "specs/benefit-entity-schema.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "2026-05-kickoff 의 나가는 링크"
+              "title": "benefit-entity-schema 의 나가는 링크"
             }
           },
           {
@@ -172,13 +172,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "meeting-notes/2026-05-kickoff.md",
+                "file": "specs/benefit-entity-schema.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "2026-05-kickoff 의 개요"
+              "title": "benefit-entity-schema 의 개요"
             }
           }
         ]
@@ -201,8 +201,9 @@
   },
   "active": "cb86d4d87ff9cb1a",
   "lastOpenFiles": [
-    "adr/ADR-001-project-setup.md",
     "meeting-notes/2026-05-kickoff.md",
+    "specs/benefit-entity-schema.md",
+    "adr/ADR-001-project-setup.md",
     "tasks/backlog.md.md",
     "specs/database-schema.md",
     "docs/vision.md",
