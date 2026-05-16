@@ -1,5 +1,21 @@
 # Benefit Entity Schema
 
+# Status
+
+Draft
+
+---
+
+# Related Documents
+
+- [[02-verification-loop]]
+- [[03-database-schema]]
+- [[04-ranking-engine]]
+- [[08-sharepoint-list-schema]]
+- [[17-kpi-and-success-metrics]]
+
+-----
+
 ## Objective
 
 회사 주변 할인 및 혜택 정보를 구조화하여

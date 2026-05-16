@@ -8,33 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "cb86d4d87ff9cb1a",
+            "id": "eec534b871a310d4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "specs/benefit-entity-schema.md",
+                "file": "templates/01-spec-template.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "benefit-entity-schema"
-            }
-          }
-        ]
-      },
-      {
-        "id": "a4154ee232461f1f",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "1be61c7ccea356f0",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "그래프 뷰"
+              "title": "01-spec-template"
             }
           }
         ]
@@ -110,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "specs/benefit-entity-schema.md",
+                "file": "templates/01-spec-template.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -120,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "benefit-entity-schema 의 백링크"
+              "title": "01-spec-template 의 백링크"
             }
           },
           {
@@ -129,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "specs/benefit-entity-schema.md",
+                "file": "templates/01-spec-template.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "benefit-entity-schema 의 나가는 링크"
+              "title": "01-spec-template 의 나가는 링크"
             }
           },
           {
@@ -172,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "specs/benefit-entity-schema.md",
+                "file": "templates/01-spec-template.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "benefit-entity-schema 의 개요"
+              "title": "01-spec-template 의 개요"
             }
           }
         ]
@@ -199,17 +183,35 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "cb86d4d87ff9cb1a",
+  "active": "40e27e7c813353e4",
   "lastOpenFiles": [
-    "meeting-notes/2026-05-kickoff.md",
-    "specs/benefit-entity-schema.md",
+    "docs/00-spec-index.md",
+    "templates/01-spec-template.md",
+    "templates",
+    "adr/ADR-003-storage-strategy.md",
+    "adr/ADR-002-platform-direction.md",
     "adr/ADR-001-project-setup.md",
-    "tasks/backlog.md.md",
-    "specs/database-schema.md",
-    "docs/vision.md",
-    "Readme.md",
-    "docs/Vision.md",
-    "환영합니다!.md",
+    "specs/18-operating-model.md",
+    "specs/17-kpi-and-success-metrics.md",
+    "specs/16-sharepoint-list-setup-guide.md",
+    "specs/15-power-automate-flow.md",
+    "specs/14-power-apps-screen-design.md",
+    "specs/11-mvp-scope.md",
+    "specs/12-roadmap.md",
+    "specs/13-security-and-governance.md",
+    "specs/10-notification-policy.md",
+    "specs/09-admin-console.md",
+    "specs/07-teams-architecture.md",
+    "specs/06-user-flow.md",
+    "specs/05-map-display-policy.md",
+    "specs/04-ranking-engine.md",
+    "specs/03-database-schema.md",
+    "specs/02-verification-loop.md",
+    "specs/01-benefit-entity-schema.md",
+    "specs/08-sharepoint-list-schema.md",
+    "docs/01-vision.md",
+    "무제.md",
+    "meeting-notes/2026-05-kickoff.md",
     "meeting-notes",
     "adr",
     "tasks",

@@ -1,4 +1,16 @@
 # ADR-001
+# Status
+
+Approved
+
+---
+
+# Related Documents
+
+- [[07-teams-architecture]]
+- [[11-mvp-scope]]
+
+---
 
 ## Title
 
